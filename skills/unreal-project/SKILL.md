@@ -61,7 +61,7 @@ description: Unreal Engine 项目通用约束。修改或分析 UE 代码、资�
 - Blueprint 创建、复制、编译及生成类/CDO 修改不放入 `ProgrammaticToolset.execute_tool_script` 的整批自动撤销事务。通过 MCP 分步调用或 MCP 的 Editor Python 入口，先核对对象路径、类型及属性，再创建、配置、编译、验证和保存；复制成功不代表后续步骤成功。`refPath` 使用工具返回的完整对象路径；设计默认值写到生成类的 CDO，不把 Blueprint 对象当成 CDO。
 - 出现 `SkeletonCompiledBlueprints`、`ClassGeneratedBy is null` 或 Blueprint 编译期间的内部对象异常后，停止对该内存对象编译、撤销和重试。保存可确认的其他工作后正常重开，核对磁盘资产状态再恢复。不得用捕获异常后返回成功掩盖失败，也不依赖撤销恢复生成类。
 - PIE 自动测试使用 UE 5.8、且引擎 `FStartPIEForAutomationCommand` 析构实现负责解除 root 时，给临时 `ULevelEditorPlaySettings` 显式 `AddToRoot()`；由该引擎命令析构执行 `RemoveFromRoot()`，包括测试取消路径；其他版本先核对同一生命周期约定，不照搬版本相关处理。不要仅依赖后续 latent command 持有设置对象，也不要在启动命令结束前自行解除 root。
-- 资产修改或可能回写资产工作区的 Git 操作按需读取[资产与 Git 安全门禁](references/asset-safety.md)；恢复与备份统一遵循当前项目根目录 `README.md` 的“资产版本与临时备份”章节。
+- 资产修改或可能回写资产工作区的 Git 操作按需读取[资产与 Git 安全门禁](references/asset-safety.md)；恢复与备份遵循当前项目根目录 `README.md` 中已确认的资产管理约定，固定模板内归于“文件夹组织细节”，不为此自行新增章节。
 
 ## UI 架构
 

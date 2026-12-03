@@ -28,12 +28,14 @@ The installation command installs the skills; initialization then creates or upd
 
 The workflow uses globally installed skills. Existing project-local copies are preserved but are not used. When adopting the workflow in an existing project, initialization consolidates confirmed information from old documents into the fixed structure, updates navigation, and retains the original files with links to the current documentation.
 
+`AGENTS.md`, `README.md`, and `Docs/ProjectOverview.md` follow [fixed templates](skills/project-documentation/references/document-templates.md). AI fills in confirmed project content while preserving headings, order, and formatting. Template changes require an explicit user request. The overview has exactly four sections: 核心体验, 游戏循环, 文档导航, and 其他重要资料; general workflow notes and template catalogs are not added to it.
+
 ## Essential project documents for game development
 
 A project needs clear documentation conventions, or things get painful later.
 Use the following shared document structure with my skill set. All paths are relative to your own project root.
 
-- `Docs/ProjectOverview.md`: Project introduction, core experience, document navigation, and other important references, such as Figma.
+- `Docs/ProjectOverview.md`: One-sentence introduction, core experience, game loop, document navigation, and project-specific references such as Figma.
 - `AGENTS.md`: Team working rules, development workflow, and rules for using skills.
 - `README.md`: Repository overview, resource directories, naming, and asset management conventions.
 - `CONTEXT.md`: Project terminology and its meanings.

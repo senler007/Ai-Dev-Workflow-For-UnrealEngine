@@ -23,10 +23,12 @@ npx --yes skills add senler007/Ai-Dev-Workflow-For-UnrealEngine --skill '*' --ag
 
 本工作流统一使用全局安装的 Skill，项目内已有同名副本保留但不使用。已有项目接入时，将旧文档中的已确认内容归并到固定结构，更新导航，并保留原文件及指向当前文档的链接。
 
+`AGENTS.md`、`README.md`、`Docs/ProjectOverview.md` 使用[固定模板](skills/project-documentation/references/document-templates.md)。AI 只能填写已确认的项目内容，保留标题、顺序和排版；修改模板须由用户明确提出。项目概览仅有“核心体验、游戏循环、文档导航、其他重要资料”四节，不自动加入通用工作流笔记或模板目录。
+
 ## 做游戏必需的项目文档
 项目一定要有明确的文档风格,不然后面会很痛苦.
 使用我这套 Skill，就统一采用下面的通用文档架构。路径都相对于自己的项目根目录。
-- Docs/ProjectOverview.md : 项目简介、核心体验、文档导航与其他重要资料(如figma参考等)的放置处
+- Docs/ProjectOverview.md : 一句话项目简介，以及核心体验、游戏循环、文档导航、其他重要资料四个固定章节。
 - AGENTS.md : 团队工作规则、开发流程与 Skill 使用规则。
 - README.md : 仓库说明、资源目录、命名与资产管理规范
 - CONTEXT.md : 项目术语及其含义
