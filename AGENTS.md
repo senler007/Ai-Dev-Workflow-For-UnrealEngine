@@ -17,5 +17,7 @@ removed packages, document maps, tests, or daily development records from remote
 history. Maintain the package catalog and usage in README.md / README.zh-CN.md;
 skill behavior belongs in skills/<name>/SKILL.md and its linked resources.
 Consumer projects must use the fixed document structure defined by
-skills/project-documentation/SKILL.md; do not add alternative-layout discovery.
+skills/project-documentation/SKILL.md. During adoption, read known legacy
+documents to consolidate confirmed content into that structure; do not introduce
+an alternative ongoing documentation layout.
 This package repository is not a consumer-project initialization target.

@@ -1,6 +1,6 @@
 interface:
   display_name: "项目一键初始化"
-  short_description: "按固定文档架构初始化项目，接入本地技能与澄清、方案和实施流程"
-  default_prompt: "使用 $setup-senler-skills 初始化当前项目，严格采用这套固定文档架构和已安装的本地 Skill。"
+  short_description: "按固定文档架构初始化项目，接入全局技能与澄清、方案和实施流程"
+  default_prompt: "使用 $setup-senler-skills 初始化当前项目，严格采用这套固定文档架构和已安装的全局 Skill。"
 policy:
   allow_implicit_invocation: true

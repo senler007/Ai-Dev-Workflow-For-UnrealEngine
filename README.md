@@ -26,6 +26,8 @@ Use $setup-senler-skills to initialize this project.
 
 The installation command installs the skills; initialization then creates or updates the core project documents and configures the development workflow to use them. Existing content is preserved, and worldbuilding and module documents are added only when needed. These rules guide future work and help keep the project organized.
 
+The workflow uses globally installed skills. Existing project-local copies are preserved but are not used. When adopting the workflow in an existing project, initialization consolidates confirmed information from old documents into the fixed structure, updates navigation, and retains the original files with links to the current documentation.
+
 ## Essential project documents for game development
 
 A project needs clear documentation conventions, or things get painful later.
@@ -46,7 +48,7 @@ Use the following shared document structure with my skill set. All paths are rel
 | --- | --- |
 | `setup-senler-skills` | Initialize project documents and the development workflow. |
 | `grilling` | Clarify requirements, boundaries, and acceptance criteria. |
-| `ask-plan-build` | Take the clarification results, make a plan, and implement after confirmation. |
+| `ask-plan-build` | Present the clarified requirements and plan together for one confirmation, then implement. |
 | `unreal-project` | Set UE project rules for C++ and Blueprint responsibilities, resource organization, asset operations, and verification. |
 | `code-review` | Check whether changes meet requirements and project rules. |
 | `project-documentation` | Maintain project documents and keep them consistent with the implementation. |

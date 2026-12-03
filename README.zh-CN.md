@@ -19,7 +19,9 @@ npx --yes skills add senler007/Ai-Dev-Workflow-For-UnrealEngine --skill '*' --ag
 ```text
 使用 $setup-senler-skills 初始化当前项目。
 ```
-执行完后,6个Skill和所有文档架构都会调整好并且后续也不会乱
+安装指令安装整套 7 个 Skill；初始化随后创建或更新项目核心文档并接入开发流程。世界观和模块文档按实际需要建立。
+
+本工作流统一使用全局安装的 Skill，项目内已有同名副本保留但不使用。已有项目接入时，将旧文档中的已确认内容归并到固定结构，更新导航，并保留原文件及指向当前文档的链接。
 
 ## 做游戏必需的项目文档
 项目一定要有明确的文档风格,不然后面会很痛苦.
@@ -39,7 +41,7 @@ npx --yes skills add senler007/Ai-Dev-Workflow-For-UnrealEngine --skill '*' --ag
 | --- | --- |
 | `setup-senler-skills` | 初始化项目文档和开发流程。 |
 | `grilling` | 澄清需求、边界和验收标准。 |
-| `ask-plan-build` | 承接澄清结论，出方案，确认后实施。 |
+| `ask-plan-build` | 将澄清结论与方案一起呈现，统一确认后实施。 |
 | `unreal-project` | 约束 UE 项目的 C++ 与蓝图分工、资源组织、资产操作和验证。 |
 | `code-review` | 检查改动是否符合需求与项目规则。 |
 | `project-documentation` | 维护项目文档，保持内容和实现一致。 |
